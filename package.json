@@ -1,0 +1,42 @@
+{
+  "name": "figu-scan",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Escáner web de figuritas Panini FIFA World Cup 2026 con OCR de OpenAI Vision. SPA estática, API key y lista por usuario en localStorage.",
+  "license": "MIT",
+  "author": {
+    "name": "RM / LTM Software",
+    "url": "https://ltmsoftware.com"
+  },
+  "homepage": "https://ltmsoftware.com",
+  "keywords": [
+    "panini",
+    "world-cup-2026",
+    "fifa",
+    "ocr",
+    "openai",
+    "vite",
+    "react",
+    "typescript",
+    "figuritas"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-basic-ssl": "^1.2.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
